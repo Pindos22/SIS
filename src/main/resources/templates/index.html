@@ -90,29 +90,17 @@
 
     <tbody>
 
-<!--    <tr th:each="s : ${students}">-->
-
-<!--        <td th:text="${s.id}"></td>-->
-<!--        <td th:text="${s.studentId}"></td>-->
-<!--        <td th:text="${s.studentName}"></td>-->
-<!--        <td th:text="${s.subjectName}"></td>-->
-<!--        <td th:text="${s.score1}"></td>-->
-<!--        <td th:text="${s.score2}"></td>-->
-<!--        <td th:text="${s.credit}"></td>-->
-<!--        <td th:text="${s.grade}"></td>-->
-
-<!--    </tr>-->
-
-    <tr th:each="student : ${students}">
-        <td th:text="${student.id}"></td>
-        <td th:text="${student.studentId}"></td>
-        <td th:text="${student.studentName}"></td>
-        <td th:text="${student.subjectName}"></td>
-        <td th:text="${student.score1}"></td>
-        <td th:text="${student.score2}"></td>
-        <td th:text="${student.credit}"></td>
-        <td th:text="${student.grade}"></td>
+    <tr th:each="s : ${scores}">
+        <td th:text="${s.studentScoreId}"></td>
+        <td th:text="${s.student.studentId}"></td>
+        <td th:text="${s.student.fullName}"></td>
+        <td th:text="${s.subject.subjectName}"></td>
+        <td th:text="${s.score1}"></td>
+        <td th:text="${s.score2}"></td>
+        <td th:text="${s.subject.credit}"></td>
+        <td th:text="${s.grade}"></td>
     </tr>
+
 
     </tbody>
 

@@ -11,16 +11,22 @@ public class Subject {
     private Integer subjectId;
 
     private String subjectCode;
-
     private String subjectName;
-
     private Integer credit;
 
     public Integer getSubjectId() {
         return subjectId;
     }
 
+    public String getSubjectCode() {
+        return subjectCode;
+    }
+
     public String getSubjectName() {
         return subjectName;
+    }
+
+    public Integer getCredit() {
+        return credit;
     }
 }
