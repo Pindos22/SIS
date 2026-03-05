@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Add Score</title>
+
+    <style>
+        body{
+            font-family: Arial;
+            margin:40px;
+        }
+
+        h2{
+            text-align:center;
+            color:#4CAF50;
+            text-transform:uppercase;
+            margin-bottom:30px;
+        }
+
+        form{
+            width:600px;
+            margin:auto;
+        }
+
+        label{
+            display:inline-block;
+            width:120px;
+            font-weight:bold;
+        }
+
+        select,input{
+            padding:6px;
+            margin-bottom:10px;
+            width:250px;
+        }
+
+        button{
+            background-color:#4CAF50;
+            color:white;
+            border:none;
+            padding:8px 15px;
+            cursor:pointer;
+            margin-top:10px;
+        }
+
+        button:hover{
+            background-color:#45a049;
+        }
+
+        .btn-back{
+            margin-top:20px;
+        }
+    </style>
+
+</head>
+
+<body>
+
+<h2>Add Score</h2>
+
+<form action="/saveScore" method="post">
+
+    <label>Student</label>
+    <select name="student.studentId">
+        <option th:each="s : ${students}"
+                th:value="${s.studentId}"
+                th:text="${s.fullName}">
+        </option>
+    </select>
+    <br>
+
+    <label>Subject</label>
+    <select name="subject.subjectId">
+        <option th:each="s : ${subjects}"
+                th:value="${s.subjectId}"
+                th:text="${s.subjectName}">
+        </option>
+    </select>
+    <br>
+
+    <label>Score 1</label>
+    <input name="score1"><br>
+
+    <label>Score 2</label>
+    <input name="score2"><br>
+
+    <button type="submit">Save</button>
+
+</form>
+
+<div style="text-align:center;">
+    <a href="/">
+        <button class="btn-back">Back</button>
+    </a>
+</div>
+
+</body>
+</html>

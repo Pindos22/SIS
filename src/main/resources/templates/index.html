@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+    <title>Student Information System</title>
+
+    <style>
+        body{
+            font-family: Arial;
+            background:#f5f5f5;
+            margin:40px;
+        }
+
+        h1{
+            color:#2f5e3a;
+        }
+
+        .header{
+            background:#3f6f4a;
+            color:white;
+            padding:15px;
+            font-size:24px;
+            font-weight:bold;
+        }
+
+        .btn{
+            background:#3f6f4a;
+            color:white;
+            border:none;
+            padding:8px 14px;
+            margin:10px 5px;
+            cursor:pointer;
+            border-radius:4px;
+        }
+
+        table{
+            width:100%;
+            border-collapse:collapse;
+            background:white;
+        }
+
+        th{
+            background:#3f6f4a;
+            color:white;
+            padding:10px;
+        }
+
+        td{
+            padding:10px;
+            border-bottom:1px solid #ddd;
+        }
+
+        tr:hover{
+            background:#f2f2f2;
+        }
+
+    </style>
+
+</head>
+
+<body>
+
+<div class="header">
+    Student Information System
+</div>
+
+<br>
+
+<a href="/addStudent">
+    <button class="btn">+ Student</button>
+</a>
+
+<a href="/addScore">
+    <button class="btn">+ Score</button>
+</a>
+
+<table>
+
+    <thead>
+    <tr>
+        <th>Id</th>
+        <th>Student Id</th>
+        <th>Student Name</th>
+        <th>Subject Name</th>
+        <th>Score 1</th>
+        <th>Score 2</th>
+        <th>Credit</th>
+        <th>Grade</th>
+    </tr>
+    </thead>
+
+    <tbody>
+
+<!--    <tr th:each="s : ${students}">-->
+
+<!--        <td th:text="${s.id}"></td>-->
+<!--        <td th:text="${s.studentId}"></td>-->
+<!--        <td th:text="${s.studentName}"></td>-->
+<!--        <td th:text="${s.subjectName}"></td>-->
+<!--        <td th:text="${s.score1}"></td>-->
+<!--        <td th:text="${s.score2}"></td>-->
+<!--        <td th:text="${s.credit}"></td>-->
+<!--        <td th:text="${s.grade}"></td>-->
+
+<!--    </tr>-->
+
+    <tr th:each="student : ${students}">
+        <td th:text="${student.id}"></td>
+        <td th:text="${student.studentId}"></td>
+        <td th:text="${student.studentName}"></td>
+        <td th:text="${student.subjectName}"></td>
+        <td th:text="${student.score1}"></td>
+        <td th:text="${student.score2}"></td>
+        <td th:text="${student.credit}"></td>
+        <td th:text="${student.grade}"></td>
+    </tr>
+
+    </tbody>
+
+</table>
+
+</body>
+</html>

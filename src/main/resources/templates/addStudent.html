@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Add Student</title>
+
+    <style>
+        body{
+            font-family: Arial;
+            margin:40px;
+        }
+
+        h2{
+            text-align:center;
+            color:#4CAF50;
+            text-transform:uppercase;
+            margin-bottom:30px;
+        }
+
+        form{
+            width:500px;
+            margin:auto;
+        }
+
+        label{
+            display:inline-block;
+            width:120px;
+            font-weight:bold;
+        }
+
+        input{
+            padding:6px;
+            margin-bottom:10px;
+            width:250px;
+        }
+
+        button{
+            background-color:#4CAF50;
+            color:white;
+            border:none;
+            padding:8px 15px;
+            cursor:pointer;
+            margin-top:10px;
+        }
+
+        button:hover{
+            background-color:#45a049;
+        }
+
+        .btn-back{
+            margin-top:20px;
+            display:block;
+            width:120px;
+            text-align:center;
+        }
+    </style>
+
+</head>
+
+<body>
+
+<h2>Add Student</h2>
+
+<form action="/saveStudent" method="post">
+
+    <label>Student Code</label>
+    <input name="studentCode"><br>
+
+    <label>Name</label>
+    <input name="fullName"><br>
+
+    <label>Address</label>
+    <input name="address"><br>
+
+    <button type="submit">Save</button>
+
+</form>
+
+<div style="text-align:center;">
+    <a href="/">
+        <button class="btn-back">Back</button>
+    </a>
+</div>
+
+</body>
+</html>
